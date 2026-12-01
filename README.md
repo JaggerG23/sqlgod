@@ -5,6 +5,13 @@ Documenting my journey as a graduate student working with SQL & trying to publis
 <details open>
       <summary>November</summary>
 
+  <h3> Week 14 (November 23rd - November 29th)</h3>
+    <ul>
+          <li>Short week due to the holiday.</li> 
+          <li>Regarding CS747, Midterm 2 has been graded where I scored 101% on what is essentially the final. </li>
+          <li>I presented the study in-person to a 400 level CS course of roughly 40~ students. As of writing this, there have been 105 unique logged participants, however, some of those are participants who opened the study and closed it without finishing so our actual N is *almost* 100+.</li>
+    </ul>
+
   <h3> Week 13 (November 16th - November 22nd)</h3>
     <ul>
       <li>Completed CS747 Midterm 2 / Final. After taking the final on the 18th, I stepped away from everything study related as my reward for surviving yet another grad class. For the record, this professor is still yet to grade anything outside of Homework 1 and Midterm 1. </li>
