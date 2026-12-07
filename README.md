@@ -3,8 +3,18 @@ Documenting my journey as a graduate student working with SQL & trying to publis
 
 ## Fall 2026
 <details open>
+      <summary>December</summary>
+  <h3> Week 15 (November 30th - December 6th)</h3>
+        <ul>
+              <li>Last two days of CS747. The class has concluded and we await our final grades. </li>
+              <li>Didn't attend this semesters final lab meeting due to family matters. I sent early charts of the study data to my advisor and lab partner to preview the direction of the results as there is less than one week left for participants to complete it. Currently there are 130 unique logged participants. </li>
+              <li>Coordinated with the professors whom participated in my study to inform them that recruitment will cease the night before their final. This is so that I can have the list of participants receiving extra credit be in the respective professors inbox by 7am on the day of their final.</li>
+        </ul>
+</details>        
+      
+      
+<details close>
       <summary>November</summary>
-
   <h3> Week 14 (November 23rd - November 29th)</h3>
     <ul>
           <li>Short week due to the holiday.</li> 
