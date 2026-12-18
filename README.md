@@ -4,6 +4,15 @@ Documenting my journey as a graduate student working with SQL & trying to publis
 ## Fall 2026
 <details open>
       <summary>December</summary>
+  <h3> Week 16 (December 7th - December 13th)</h3>
+        <ul>
+              <li>Final week of the Fall 2026 semester.</li>
+              <li> As classes began to take their final, recruitment for the study has concluded. The way I handled this was by putting a notice at the start of the study that stated if students were in certain class sections, their participation would no longer be counted and they would not receive extra credit. The students had until the night before their final to submit, afterwards any participation would no longer count. The morning of a final, I would send the professor an email at 7am with the list of students who participated in the study and deserve extra credit. This was intentional as I did not want the professors to wait on me before they could publish final grades, I wanted them to be able to host the final, and after grading they can account for extra credit in the course and be done. </li>
+              <li>By the end of the week, the study concluded and we finished with an N=163. </li>
+              <li>The gameplay for winter break is data analysis and begin writing my thesis. As I no longer have coursework to complete, all of my attention can go towards writing this thesis and trying to make it the best it can possible be.</li>
+        </ul>
+
+      
   <h3> Week 15 (November 30th - December 6th)</h3>
         <ul>
               <li>Last two days of CS747. The class has concluded and we await our final grades. </li>
